@@ -3,6 +3,12 @@ All notable changes in pdfminer.six will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- Endless loop in `resolve1` and `resolve_all` on an indirect object that refers to itself ([#1346](https://github.com/pdfminer/pdfminer.six/pull/1346))
+
 ## [20260107]
 
 ### Added
